@@ -1,0 +1,1 @@
+[Home / Оглавление](Home) · Source / Ревизия: [5a5662d](https://github.com/Artem7898/novatradecore/commit/5a5662d1883f706b734ddc1b87c0a0a6dd88fa8a) · Checked / Проверено: 2026-12-09 · App / Приложение: 2.0.0
